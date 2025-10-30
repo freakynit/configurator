@@ -1,0 +1,50 @@
+{
+  "name": "@freakynit/configurator",
+  "version": "1.0.0",
+  "description": "Type-safe YAML configuration loader for Node.js with environment variable templating via Nunjucks. Supports local overrides, deep merging, caching, and customizable environment handling for clean and flexible configuration management.",
+  "author": "freakynit",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prebuild": "npm run clean",
+    "prepublishOnly": "npm run build",
+    "publish:public": "npm publish --access public"
+  },
+  "dependencies": {
+    "nunjucks": "^3.2.4",
+    "yaml": "^2.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^14.6.4",
+    "@types/nunjucks": "^3.2.4",
+    "tsx": "^4.20.6",
+    "typescript": "^5.6.3"
+  },
+  "keywords": ["config", "configuration", "config-loader", "yaml", "yml", "nunjucks", "templating", "environment", "env", "dotenv", "settings", "config-manager", "config-parser", "nodejs", "typescript", "type-safe", "deep-merge", "config-cache", "app-config", "config-file", "environment-variables", "config-overrides", "typed-config"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/freakynit/configurator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/freakynit/configurator/issues"
+  },
+  "homepage": "https://github.com/freakynit/configurator#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT"
+}
